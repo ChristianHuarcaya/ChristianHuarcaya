@@ -6,13 +6,8 @@
 
                                           ## 🚀 Sobre mí
 
-Soy desarrollador backend enfocado en Java y Spring Boot, especializado en la construcción de APIs REST y sistemas escalables basados en microservicios.
-Trabajo aplicando buenas prácticas como principios SOLID, Clean Architecture y testing con JUnit y Mockito, asegurando código mantenible y de calidad.
-Tengo experiencia con herramientas como Git, Maven, Postman y Swagger para el desarrollo y documentación de servicios backend.
-
-Actualmente estoy trabajando en proyectos reales como:
-- 🔐 Sistema de autenticación con JWT + OAuth2 (Google)
-- ♻️ Sistema de reciclaje inteligente con arquitectura de microservicios
+Backend Developer enfocado en Java y Spring Boot, especializado en construir APIs seguras y sistemas escalables basados en microservicios.
+Actualmente desarrollando soluciones reales como autenticación con JWT + OAuth2 y sistemas backend completos.
 
 ---
 
@@ -23,18 +18,16 @@ Actualmente estoy trabajando en proyectos reales como:
 - Spring Security
 - Microservices
 - PostgreSQL
-- MySQL
 - Docker
 - JWT
 - JUnit & Mockito
 - Git
-
 ---
 
 ## 📌 Proyectos destacados
 
-- 🔐 Authentication System (JWT + OAuth2)  
-- ♻️ Sistema de Reciclaje Inteligente  
+- 🔐 Authentication System (JWT + OAuth2) (En desarrollo)
+- ♻️ Sistema de Reciclaje Inteligente (https://github.com/ChristianHuarcaya/Sistema-web-ecoreciclaje-inteligente) 
 - 🧾 API REST con arquitectura en capas  
 
 ---
@@ -50,5 +43,5 @@ Actualmente estoy trabajando en proyectos reales como:
 ---
 
 ## 📊 Actividad
+💻 Construyendo proyectos reales y mejorando cada día como Backend Developer.
 
-Siempre aprendiendo y construyendo proyectos reales 🚀
