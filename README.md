@@ -4,9 +4,11 @@
                           Backend Developer | Java & Spring Boot | Microservices
 
 
-                                      ## 🚀 Sobre mí
+                                          ## 🚀 Sobre mí
 
-Soy desarrollador backend enfocado en Java y Spring Boot, apasionado por construir APIs seguras y sistemas escalables.
+Soy desarrollador backend enfocado en Java y Spring Boot, especializado en la construcción de APIs REST y sistemas escalables basados en microservicios.
+Trabajo aplicando buenas prácticas como principios SOLID, Clean Architecture y testing con JUnit y Mockito, asegurando código mantenible y de calidad.
+Tengo experiencia con herramientas como Git, Maven, Postman y Swagger para el desarrollo y documentación de servicios backend.
 
 Actualmente estoy trabajando en proyectos reales como:
 - 🔐 Sistema de autenticación con JWT + OAuth2 (Google)
