@@ -45,15 +45,3 @@ Actualmente desarrollando soluciones reales como autenticación con JWT + OAuth2
 ## 📊 Actividad
 💻 Construyendo proyectos reales y mejorando cada día como Backend Developer.
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ChristianHuarcaya&show_icons=true&theme=radical" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChristianHuarcaya&layout=compact&theme=radical" />
-</p>
-
