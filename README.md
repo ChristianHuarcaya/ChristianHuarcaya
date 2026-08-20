@@ -36,9 +36,7 @@ Backend Developer enfocado en Java y Spring Boot, especializado en construir API
 - 📧 christianaaron0305@gmail.com
 - ☎ 913187667
 - 💼 LinkedIn: https://www.linkedin.com/in/christian-huarcaya-pumahualcca  
-- 💻 GitHub: https://github.com/ChristianHuarcaya
-
-
+  
 ---
 
 ## 📊 Actividad
