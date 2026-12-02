@@ -1,44 +1,53 @@
-                                        
-                                       Hola 👋, soy Christian Huarcaya
-                                         
-                          Backend Developer | Java & Spring Boot | Microservices
+                                       👋 Hola, soy Christian Huarcaya
 
+                                QA Engineer | QA Automation | Java | API Testing
 
-                                           🚀 Sobre mí
+Soy profesional en crecimiento dentro del área de Quality Assurance, con experiencia como QA Junior y conocimientos en desarrollo backend con Java y Spring Boot.
 
-Backend Developer enfocado en Java y Spring Boot, especializado en construir APIs seguras y sistemas escalables basados en microservicios.
+Me enfoco en garantizar la calidad del software mediante diseño y ejecución de casos de prueba, validación de APIs REST, pruebas funcionales, consultas SQL y mejora continua de procesos de testing.
 
----
+ 🚀 Tecnologías y herramientas
 
-## 🛠️ Tecnologías
+  QA & Testing
+- Functional Testing
+- Regression Testing
+- Test Case Design
+- API Testing
+- Postman
+- SoapUI
+- Jira
 
+ Automation & Programming
 - Java
+- Selenium WebDriver
+- JUnit 5
+- Mockito
+- Cucumber
+- Playwright
+
+Backend Development
 - Spring Boot
-- Spring Security
+- REST APIs
 - Microservices
+- JWT / Spring Security
+
+Databases & DevOps
 - PostgreSQL
+- MySQL
+- Git / GitHub
 - Docker
-- JWT
-- JUnit & Mockito
-- Git
----
+- CI/CD
 
-## 📌 Proyectos destacados
+🎯 Actualmente aprendiendo
 
-- 🔐 Authentication System (JWT + OAuth2) (En desarrollo)
-- ♻️ Sistema de Reciclaje Inteligente (https://github.com/ChristianHuarcaya/Sistema-web-ecoreciclaje-inteligente) 
-- 🧾 API REST con arquitectura en capas  
+- Automatización de pruebas con Selenium y Java.
+- Frameworks de automatización y arquitectura de testing.
+- Pruebas de APIs y validaciones avanzadas.
+- Integración de pruebas en pipelines CI/CD.
 
----
+📫 Conecta conmigo
 
-## 📫 Contacto
-
-- 📧 christianaaron0305@gmail.com
-- ☎ 913187667
-- 💼 LinkedIn: https://www.linkedin.com/in/christian-huarcaya-pumahualcca  
-  
----
-
-## 📊 Actividad
-💻 Construyendo proyectos reales y mejorando cada día como Backend Developer.
+- LinkedIn: [Christian Huarcaya](https://www.linkedin.com/in/christian-huarcaya-pumahualcca/)
+- GitHub: [ChristianHuarcaya](https://github.com/ChristianHuarcaya)
+- Correo: christianaaron0305@gmail.com
 
